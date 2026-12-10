@@ -1,7 +1,7 @@
 import 'dart:math';
 
 import 'package:example/extension.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:infinite_calendar_view/infinite_calendar_view.dart';
 
 DateTime get _now => DateTime.now();

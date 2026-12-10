@@ -3,7 +3,7 @@ import 'package:example/views/events_planner_multi_columns_view.dart';
 import 'package:example/views/events_planner_multi_columns_view2.dart';
 import 'package:example/views/events_planner_one_day_view.dart';
 import 'package:example/views/events_planner_three_days_view.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:infinite_calendar_view/infinite_calendar_view.dart';
 
 import 'app_bar.dart';

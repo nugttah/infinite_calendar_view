@@ -1,7 +1,7 @@
 import 'package:example/data.dart';
 import 'package:example/extension.dart';
 import 'package:example/utils.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:infinite_calendar_view/infinite_calendar_view.dart';
 import 'package:random_avatar/random_avatar.dart';
 import 'package:table_calendar/table_calendar.dart';
