@@ -1,5 +1,5 @@
 import 'package:example/utils.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:infinite_calendar_view/infinite_calendar_view.dart';
 
 class EventsMonthsView extends StatelessWidget {
@@ -45,7 +45,7 @@ class EventsMonthsView extends StatelessWidget {
     );
   }
 
-  move(CalendarData data, Event event, DateTime newDay) {
+  void move(CalendarData data, Event event, DateTime newDay) {
     data.moveEvent(
       event,
       newDay.copyWith(

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../events_planner.dart';
 import '../../painters/events_painters.dart';

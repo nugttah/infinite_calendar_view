@@ -1,7 +1,7 @@
 import 'dart:ui';
 
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:infinite_calendar_view/src/utils/default_text.dart';
 import 'package:sticky_infinite_list/models/alignments.dart';
@@ -602,7 +602,7 @@ class EventsPlannerState extends State<EventsPlanner> {
     });
   }
 
-  void updateVerticalScrollOffset(verticalScrollOffset) {
+  void updateVerticalScrollOffset(double verticalScrollOffset) {
     mainVerticalController.jumpTo(verticalScrollOffset);
   }
 

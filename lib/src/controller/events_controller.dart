@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../events/event.dart';
 import '../utils/extension.dart';
@@ -34,7 +34,7 @@ class EventsController extends ChangeNotifier {
     notifyListeners();
   }
 
-  updateFocusedDay(DateTime day) {
+  void updateFocusedDay(DateTime day) {
     focusedDay = day;
     onFocusedDayChange?.call(day);
   }
@@ -113,7 +113,7 @@ class CalendarData {
   void replaceDayEvents(
     DateTime day,
     List<Event> events, [
-    final Object? eventType,
+    Object? eventType,
   ]) {
     removeDayEvents(day, eventType);
     addEvents(events);
@@ -140,7 +140,7 @@ class CalendarData {
   /// remove all event for day
   /// if eventType is entered, remove juste day event type
   /// does not delete multi-day events that do not start on that day
-  void removeDayEvents(DateTime day, [final Object? eventType]) {
+  void removeDayEvents(DateTime day, [Object? eventType]) {
     var eventsToRemove = dayEvents[day.withoutTime]?.where((e) =>
             (eventType == null || (e.eventType == eventType)) &&
             (!e.isMultiDay || e.daysIndex == 0)) ??
@@ -184,7 +184,7 @@ class CalendarData {
   }
 
   // clear all data
-  clearAll() {
+  void clearAll() {
     dayEvents.clear();
   }
 }

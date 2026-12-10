@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const String defaultType = "default";
 
@@ -72,19 +72,19 @@ class Event {
   bool get isMultiDay => daysIndex != null;
 
   Event copyWith({
-    final int? columnIndex,
-    final DateTime? startTime,
-    final DateTime? endTime,
-    final bool? isFullDay,
-    final String? title,
-    final String? description,
-    final Color? color,
-    final Color? textColor,
-    final Object? data,
-    final Object? eventType,
-    final int? daysIndex,
-    final DateTime? effectiveStartTime,
-    final DateTime? effectiveEndTime,
+    int? columnIndex,
+    DateTime? startTime,
+    DateTime? endTime,
+    bool? isFullDay,
+    String? title,
+    String? description,
+    Color? color,
+    Color? textColor,
+    Object? data,
+    Object? eventType,
+    int? daysIndex,
+    DateTime? effectiveStartTime,
+    DateTime? effectiveEndTime,
   }) {
     var event = Event(
       columnIndex: columnIndex ?? this.columnIndex,
